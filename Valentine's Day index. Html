@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Valentine Surprise</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(#ffcccc, #ffe6f2);
+      margin-top: 70px;
+    }
+
+    h2 {
+      color: #d63384;
+      font-size: 32px;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 12px 30px;
+      margin: 15px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    .no {
+      background-color: #999;
+      color: white;
+    }
+
+    #error {
+      color: red;
+      font-size: 20px;
+      display: none;
+    }
+
+    #heart {
+      font-size: 90px;
+      cursor: pointer;
+      display: none;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    #message {
+      font-size: 26px;
+      color: #c9184a;
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Will you be mine? 💕</h2>
+
+<button class="yes" onclick="yesClicked()">YES ❤️</button>
+<button class="no" onclick="noClicked()">NO ❌</button>
+
+<p id="error">❌ Error</p>
+
+<div id="heart" onclick="showMessage()">❤️</div>
+
+<div id="message">
+  ❤️ Happy Valentine’s Day Rohith ❤️
+</div>
+
+<script>
+  function yesClicked() {
+    document.getElementById("heart").style.display = "block";
+    document.getElementById("error").style.display = "none";
+  }
+
+  function noClicked() {
+    document.getElementById("error").style.display = "block";
+    document.getElementById("heart").style.display = "none";
+    document.getElementById("message").style.display = "none";
+  }
+
+  function showMessage() {
+    document.getElementById("message").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
